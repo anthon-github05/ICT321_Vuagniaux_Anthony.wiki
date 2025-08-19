@@ -2,30 +2,25 @@
 ## 19.08.2025
 # Installation de l'environnement
 
-### Installer git
+# Installation rapide des outils
 
-* [Lien pour installer git](https://git-scm.com/downloads)
+## 1. Installer Git
+- Télécharge Git : [https://git-scm.com/downloads](https://git-scm.com/downloads)  
+- Installe-le avec les options par défaut.  
 
-### Installer webstorm
- 
-* [Lien pour installer webstorm]()
+## 2. Installer WebStorm
+- Télécharge WebStorm : [https://www.jetbrains.com/webstorm/download/](https://www.jetbrains.com/webstorm/download/)  
+- Installe-le.  
 
-### Installer Node js
+## 3. Installer Node.js
+- Télécharge Node.js (version LTS) : [https://nodejs.org/en/download/](https://nodejs.org/en/download/)  
+- Installe-le.  
 
-* [Lien pour installer Node js](https://nodejs.org/en/download)
-
-### Installer NPM
-
-* [Lien de la documentation NPM](https://docs.npmjs.com/downloading-and-installing-node-js-and-npm)
-
-1.Taper la commande dans le "cmd" ==> npm install -g npm
-
-### Dernière étapes contrôler si tous est bien installés
-
-Dans le cmd taper:
-
-1. node -v
-2. npm -v
+## 4. Mettre à jour NPM
+- Ouvre le terminal (cmd).  
+- Tape la commande :  
+```bash
+npm install -g npm
 
 <img width="247" height="118" alt="image1" src="https://github.com/user-attachments/assets/f5e8829f-9462-4193-bd92-1a45230bf7d1" />
 
