@@ -27,4 +27,4 @@ Dans le cmd taper:
 1. node -v
 2. npm -v
 
-![Capture d’écran]
+![Capture d’écran](https://github.com/anthon-github05/ICT321_Vuagniaux_Anthony/wiki/Documentation/imgs/image1.jpg)
