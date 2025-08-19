@@ -27,4 +27,4 @@ Dans le cmd taper:
 1. node -v
 2. npm -v
 
-![Résultat commandes](imgs/image1.png)
+![Capture d’écran]
