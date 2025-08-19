@@ -27,4 +27,6 @@ Dans le cmd taper:
 1. node -v
 2. npm -v
 
-![Capture d’écran](https://github.com/anthon-github05/ICT321_Vuagniaux_Anthony/wiki/Documentation/imgs/image1.jpg)
+<img width="247" height="118" alt="image1" src="https://github.com/user-attachments/assets/f5e8829f-9462-4193-bd92-1a45230bf7d1" />
+
+
