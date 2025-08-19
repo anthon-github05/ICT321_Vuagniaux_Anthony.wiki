@@ -1,8 +1,7 @@
 ## Anthony Vuagiaux
 ## 19.08.2025
-# Installation de l'environnement
 
-# Installation rapide des outils
+# Installation de l'environnement
 
 ## 1. Installer Git
 - Télécharge Git : [https://git-scm.com/downloads](https://git-scm.com/downloads)  
