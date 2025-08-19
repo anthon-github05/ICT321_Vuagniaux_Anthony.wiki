@@ -34,6 +34,6 @@
 npm install -g npm
 
 
-<img width="247" height="118" alt="image1" src="https://github.com/user-attachments/assets/f5e8829f-9462-4193-bd92-1a45230bf7d1" />
+<img width="247" height="118" alt="image1" src="https://github.com/user-attachments/assets/e08d9bf2-afa4-483a-af9b-64cafcb03150" />
 
 
