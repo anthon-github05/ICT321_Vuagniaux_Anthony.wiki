@@ -16,4 +16,15 @@
 
 ### Installer NPM
 
-* [Lien de la documentation NPM
+* [Lien de la documentation NPM](https://docs.npmjs.com/downloading-and-installing-node-js-and-npm)
+
+1.Taper la commande dans le "cmd" ==> npm install -g npm
+
+### Dernière étapes contrôler si tous est bien installés
+
+Dans le cmd taper:
+
+1. node -v
+2. npm -v
+
+![Résultat commandes](imgs/image1.png)
