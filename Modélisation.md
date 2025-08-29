@@ -20,6 +20,6 @@
 # Modélisation de la base de données
 ### trois entités principales :
 
-Pizza : représente chaque pizza proposée (nom, prix).
-Ingrédient : liste tous les ingrédients disponibles.
-Pizza_Ingrédient : fait le lien entre les pizzas et leurs ingrédients
+- Pizza : représente chaque pizza proposée (nom, prix).
+- Ingrédient : liste tous les ingrédients disponibles.
+- Pizza_Ingrédient : fait le lien entre les pizzas et leurs ingrédients
